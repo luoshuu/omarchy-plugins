@@ -10,7 +10,7 @@ PipeWire controls that do not belong in a compact quick panel.
 | Plugin | Purpose |
 | --- | --- |
 | [Advanced Audio Control](https://github.com/ssupt/omarchy-audio-control) | Per-application output routing, device profiles, Bluetooth codecs, and headset policy |
-| [Bluetooth Audio](https://github.com/ssupt/omarchy-bluetooth-audio) | Active-codec status and audio-mode selection inside Omarchy's Bluetooth panel |
+| [Advanced Bluetooth Audio](https://github.com/ssupt/omarchy-bluetooth-audio) | View and switch Bluetooth audio codecs inside Omarchy's native Bluetooth panel |
 
 They are separate plugins because each extends a different built-in Omarchy
 widget. Install either one independently or use both as a unified audio setup.
