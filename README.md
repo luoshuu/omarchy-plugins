@@ -2,6 +2,21 @@
 
 Omarchy Quattro plugins by [ssupt](https://github.com/ssupt).
 
+## Media Controls
+
+[Media Controls](https://github.com/ssupt/omarchy-media-controls) turns the
+built-in media widget into an adaptive now-playing rail with album art,
+previous/play-pause/next controls, and a focused lyrics window. It works with
+Spotify and local MPRIS players, reads local embedded or sidecar lyrics first,
+and uses LRCLIB as an optional streaming fallback.
+
+```bash
+omarchy plugin add https://github.com/ssupt/omarchy-media-controls.git --enable
+```
+
+The layout adapts to top, bottom, left, and right bars. Removing the plugin
+restores Omarchy's built-in media widget.
+
 ## Audio Control Suite
 
 The audio suite keeps Omarchy's native shell experience while restoring deeper
